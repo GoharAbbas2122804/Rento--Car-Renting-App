@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="501.28000793457034"
+   height="75.36453529202126"
+   viewBox="0 0 230 34.5791630282359"
+   class="css-1j8o68f"
+   version="1.1"
+   id="svg17"
+   xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bmwBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0066CC;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#003d7a;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="carBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a75ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0052cc;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- BMW Style Car Icon -->
+  <g id="bmw-car" transform="translate(10, 5)">
+    <!-- Car Body -->
+    <path d="M5 15 L5 12 L8 8 L20 7 L32 8 L35 12 L35 15 L37 15 L37 18 L35 18 L35 20 L32 20 L32 18 L10 18 L10 20 L7 20 L7 18 L5 18 L5 15 Z" 
+          fill="url(#carBody)" stroke="#003d7a" stroke-width="0.5"/>
+    
+    <!-- BMW Kidney Grille -->
+    <ellipse cx="6.5" cy="14" rx="1" ry="2" fill="#000000" opacity="0.8"/>
+    <ellipse cx="6.2" cy="14" rx="0.7" ry="1.5" fill="#ffffff" opacity="0.3"/>
+    
+    <!-- BMW Roundel -->
+    <circle cx="21" cy="11" r="2.5" fill="#ffffff" stroke="#0066CC" stroke-width="0.4"/>
+    <path d="M19.5 9.5 A2,2 0 0,1 22.5 9.5 A2,2 0 0,1 22.5 12.5 A2,2 0 0,1 19.5 12.5 Z" fill="#0066CC"/>
+    <path d="M19.5 11 L22.5 11 M21 9.5 L21 12.5" stroke="#ffffff" stroke-width="0.3"/>
+    
+    <!-- Headlights -->
+    <ellipse cx="6" cy="13" rx="1.2" ry="0.8" fill="#ffffff" opacity="0.9"/>
+    <ellipse cx="6" cy="13" rx="0.8" ry="0.5" fill="#e6f3ff"/>
+    
+    <!-- Side Windows -->
+    <path d="M12 9 L18 8.5 L26 8.5 L30 9 L29 12 L13 12 Z" 
+          fill="#87CEEB" opacity="0.6" stroke="#4682B4" stroke-width="0.2"/>
+    
+    <!-- Wheels -->
+    <circle cx="12" cy="18" r="2.5" fill="#2c2c2c" stroke="#1a1a1a" stroke-width="0.3"/>
+    <circle cx="12" cy="18" r="1.8" fill="#404040"/>
+    <circle cx="12" cy="18" r="1" fill="#666666"/>
+    
+    <circle cx="30" cy="18" r="2.5" fill="#2c2c2c" stroke="#1a1a1a" stroke-width="0.3"/>
+    <circle cx="30" cy="18" r="1.8" fill="#404040"/>
+    <circle cx="30" cy="18" r="1" fill="#666666"/>
+    
+    <!-- Wheel Rims -->
+    <g stroke="#999999" stroke-width="0.2" fill="none">
+      <circle cx="12" cy="18" r="1.5"/>
+      <circle cx="30" cy="18" r="1.5"/>
+      <path d="M10.5 18 L13.5 18 M12 16.5 L12 19.5"/>
+      <path d="M28.5 18 L31.5 18 M30 16.5 L30 19.5"/>
+    </g>
+    
+    <!-- Car Details -->
+    <rect x="8" y="11" width="26" height="1" fill="#003d7a" opacity="0.3"/>
+    <ellipse cx="36" cy="15" rx="0.8" ry="0.6" fill="#ff4444" opacity="0.8"/>
+  </g>
+  
+  <!-- Rento Text -->
+  <g id="rento-text" transform="translate(75, 8)">
+    <!-- R -->
+    <path d="M2 4 L2 24 L6 24 L6 16 L12 16 C15 16 17 15 18 13 C18.5 12 18.5 11 18 10 C17 8 15 7 12 7 L2 7 Z M6 10 L12 10 C13 10 13.5 10.5 13.5 11.5 C13.5 12.5 13 13 12 13 L6 13 Z" 
+          fill="#2c2c2c"/>
+    
+    <!-- E -->
+    <path d="M22 7 L22 24 L38 24 L38 21 L26 21 L26 17 L36 17 L36 14 L26 14 L26 10 L38 10 L38 7 Z" 
+          fill="#2c2c2c"/>
+    
+    <!-- N -->
+    <path d="M42 7 L42 24 L46 24 L46 14 L54 24 L58 24 L58 7 L54 7 L54 17 L46 7 Z" 
+          fill="#2c2c2c"/>
+    
+    <!-- T -->
+    <path d="M62 7 L62 10 L68 10 L68 24 L72 24 L72 10 L78 10 L78 7 Z" 
+          fill="#2c2c2c"/>
+    
+    <!-- O -->
+    <path d="M82 7 C78 7 75 10 75 15.5 C75 21 78 24 82 24 C86 24 89 21 89 15.5 C89 10 86 7 82 7 Z M82 10 C84 10 85 12 85 15.5 C85 19 84 21 82 21 C80 21 79 19 79 15.5 C79 12 80 10 82 10 Z" 
+          fill="#2c2c2c"/>
+  </g>
+</svg>
